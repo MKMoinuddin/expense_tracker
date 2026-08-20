@@ -7,7 +7,7 @@ import { toast } from 'react-toastify'
 import Link from 'next/link'
 import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
-function createpost() {
+function Createpost() {
   
 
   const { data: session, status } = useSession()
@@ -169,7 +169,9 @@ function createpost() {
 }
 
 export default function page(){
+  return(
   <Suspense fallback={<div>Loading...</div>}>
-    <createpost/>
+    <Createpost/>
   </Suspense>
+  )
 }
